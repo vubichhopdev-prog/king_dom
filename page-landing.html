@@ -1,0 +1,341 @@
+<!-- <?php
+/*
+Template Name: My Custom Landing Page
+*/
+?> -->
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KINGDOM BABER SHOP - Holičství</title>
+    <link rel="stylesheet" href="barbershop.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- <?php wp_head(); ?> -->
+</head>
+
+<body>
+    
+    <!-- Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">KINGDOM BABER SHOP</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">O NÁS</a></li>
+                    <li><a href="#services">SLUŽBY</a></li>
+                    <li><a href="#prices">CENÍK</a></li>
+                    <li><a href="#team">TÝM</a></li>
+                    <li><a href="#contact">KONTAKT</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>VÍTEJTE DÁMY A PÁNOVÉ</h1>
+            <div class="divider"></div>
+            <p>MODERNÍ POHLED NA TRADIČNÍ ÚČESY</p>
+            <div class="hero-buttons">
+                <a href="#reservation" class="btn btn-primary">REZERVUJTE SE</a>
+                <a href="#contact" class="btn btn-outline">NAPIŠTE NÁM</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>MODERNÍ POHLED NA<br>TRADIČNÍ ÚČESY</h2>
+                <p>Jsme tým profesionálů, kteří se starají o váš vzhled s maximální péčí. Naše studio kombinuje tradiční
+                    techniky s moderním stylem. Přijďte si odpočinout a nechte se hýčkat v příjemném prostředí.</p>
+                <div class="signature">
+                    <!-- Signature placeholder -->
+                </div>
+            </div>
+            <div class="about-image-wrapper">
+                <div class="about-image">
+                    <!-- Image will be CSS background or img tag -->
+                </div>
+                <div class="opening-hours">
+                    <h3>OTEVÍRACÍ DOBA</h3>
+                    <div class="hours-row">
+                        <span>PONDĚLÍ - PÁTEK</span>
+                        <span>10:00 - 20:00</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>SOBOTA</span>
+                        <span>10:00 - 15:00</span>
+                    </div>
+                    <div class="hours-row">
+                        <span>NEDĚLE</span>
+                        <span>ZAVŘENO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">10</span>
+                <span class="stat-label">LET ZKUŠENOSTÍ</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">1000+</span>
+                <span class="stat-label">SPOKOJENÝCH ZÁKAZNÍKŮ</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">OCENĚNÍ</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">30+</span>
+                <span class="stat-label">PRODUKTŮ K PRODEJI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>VYPADÁŠ SKVĚLE, TEĎ TO DOKONČI!</h2>
+                <div class="divider mx-auto"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-cut"></i>
+                    <h3>STŘIH</h3>
+                    <p>Precizní střih nůžkami nebo strojkem dle vašeho přání a tvaru obličeje.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-pump-soap"></i>
+                    <h3>HOLENÍ</h3>
+                    <p>Tradiční holení břitvou s napařením, které zanechá vaši tvář dokonale hladkou.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-mask"></i> <!-- Better icon for beard/face care -->
+                    <h3>ÚPRAVA VOUSŮ</h3>
+                    <p>Zastřižení a tvarování vousů, péče olejem a balzámem.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>BARVENÍ</h3>
+                    <p>Decentní zakrytí šedin nebo kompletní změna barvy pro nový styl.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-spray-can"></i>
+                    <h3>STYLING</h3>
+                    <p>Finální úprava účesu pomocí kvalitních produktů pro perfektní vzhled.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-wine-glass-alt"></i>
+                    <h3>RELAX</h3>
+                    <p>Dopřejte si chvíli klidu s naší kávou nebo whisky během čekání.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price List Section -->
+    <section id="prices" class="prices-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>CENÍK SLUŽEB</h2>
+                <div class="divider mx-auto"></div>
+            </div>
+            <div class="prices-grid">
+                <div class="price-item">
+                    <span class="price-name">PÁNSKÝ STŘIH</span>
+                    <span class="price-dots"></span>
+                    <span class="price-value">450 Kč</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-name">STŘIH STROJKEM</span>
+                    <span class="price-dots"></span>
+                    <span class="price-value">300 Kč</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-name">HOLENÍ HOT TOWEL</span>
+                    <span class="price-dots"></span>
+                    <span class="price-value">400 Kč</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-name">STŘIH + HOLENÍ (COMBO)</span>
+                    <span class="price-dots"></span>
+                    <span class="price-value">750 Kč</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-name">DĚTSKÝ STŘIH</span>
+                    <span class="price-dots"></span>
+                    <span class="price-value">350 Kč</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-name">ÚPRAVA VOUSŮ</span>
+                    <span class="price-dots"></span>
+                    <span class="price-value">250 Kč</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>NAVŠTIVTE NÁS DNES A ZAŽIJTE UMĚNÍ PÉČE O VZHLED,<br>KTERÉ VÁM POMŮŽE CÍTIT SE SEBEVĚDOMĚJI.</h2>
+            <a href="#reservation" class="btn btn-primary mt-4">REZERVACE</a>
+        </div>
+    </section>
+
+    <!-- Elegant Look Section -->
+    <section class="elegant-section">
+        <div class="container elegant-grid">
+            <div class="elegant-image"></div>
+            <div class="elegant-content">
+                <span class="subtitle">KINGDOM BABER SHOP</span>
+                <h2>VAŠE DESTINACE PRO ELEGANTNÍ VZHLED</h2>
+                <p>Profesionální péče, která zvýrazní vaše přednosti.</p>
+
+                <div class="skill-bar">
+                    <div class="skill-info">
+                        <span>PÁNSKÉ STŘIHY</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info">
+                        <span>HOLENÍ BŘITVOU</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info">
+                        <span>STYLING</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <a href="#about" class="btn btn-outline small-btn">ČÍST VÍCE O NÁS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container text-center">
+            <h2>GALERIE</h2>
+            <div class="divider mx-auto"></div>
+            <p class="section-subtitle">UKÁZKY NAŠÍ PRÁCE A PROSTŘEDÍ</p>
+            <div class="gallery-grid">
+                <div class="gallery-item"
+                    style="background-image: url('public/1.jpg');">
+                </div>
+                <div class="gallery-item"
+                    style="background-image: url('public/2.jpg');">
+                </div>
+                <div class="gallery-item"
+                    style="background-image: url('public/3.jpg');">
+                </div>
+                <div class="gallery-item"
+                    style="background-image: url('public/4.jpg');">
+                </div>
+                <div class="gallery-item"
+                    style="background-image: url('public/5.jpg');">
+                </div>
+                <div class="gallery-item"
+                    style="background-image: url('public/6.jpg');">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container text-center">
+            <h2>NAŠI SKVĚLÍ HOLIČI</h2>
+            <div class="divider mx-auto"></div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo"><i class="fas fa-user-tie"></i></div> <!-- Check if we can get images -->
+                    <h3>HARY</h3>
+                    <span class="role">BARBER</span>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo"><i class="fas fa-user-tie"></i></div>
+                    <h3>HONZA</h3>
+                    <span class="role">MASTER BARBER</span>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo"><i class="fas fa-user-tie"></i></div>
+                    <h3>LUKAS</h3>
+                    <span class="role">BARBER</span>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo"><i class="fas fa-user-tie"></i></div>
+                    <h3>MIKE</h3>
+                    <span class="role">JUNIOR BARBER</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="main-footer">
+        <div class="container">
+            <div class="footer-logo">KINGDOM BABER SHOP</div>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <p>+420 123 456 789</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p><a href="https://goo.gl/maps/placeholder" target="_blank">Hlavní ulice 123, Praha</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <p>Otevřeno od: 1. Ledna 2020</p>
+                </div>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; 2023 KINGDOM BABER SHOP. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+    <script src="barbershop.js"></script>
+    <!-- <?php wp_footer(); ?> -->
+</body>
+
+</html>
